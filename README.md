@@ -1,2 +1,19 @@
-# next-e-com
-nextjs e-com for frontend development
+# My Store — Next.js + Tailwind + Redux Toolkit
+
+A simple e-commerce demo app showing **product listing**, **cart functionality**, **search**, and **Redux Toolkit persistence**.
+
+## Tech Stack
+- Next.js 14 (App Router)
+- Tailwind CSS
+- Redux Toolkit
+- Local API route (`/api/products`)
+
+---
+
+## Setup
+
+```bash
+git clone https://github.com/kumarprincepk/next-e-com.git
+cd next-e-com
+npm install
+npm run dev
