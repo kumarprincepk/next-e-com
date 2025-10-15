@@ -1,6 +1,6 @@
 # My Store — Next.js + Tailwind + Redux Toolkit
 
-A simple e-commerce demo app showing **product listing**, **cart functionality**, **search**, and **Redux Toolkit persistence**.
+A simple e-commerce frontend assisgnment showing **product listing**, **cart functionality**, **search**, and **Redux Toolkit persistence**.
 
 ## Tech Stack
 - Next.js 14 (App Router)
