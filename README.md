@@ -1,4 +1,4 @@
-# My Store — Next.js + Tailwind + Redux Toolkit
+# next-e-com — Next.js + Tailwind + Redux Toolkit
 
 A simple e-commerce frontend assisgnment showing **product listing**, **cart functionality**, **search**, and **Redux Toolkit persistence**.
 
@@ -17,3 +17,5 @@ git clone https://github.com/kumarprincepk/next-e-com.git
 cd next-e-com
 npm install
 npm run dev
+
+screen sort
