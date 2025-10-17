@@ -20,7 +20,7 @@ export default function CartItem({ item }: CartItemProps) {
       />
       <div className="flex-1">
         <h3 className="text-lg font-semibold text-gray-800">{item.title}</h3>
-        <p className="text-blue-600 font-bold">${item.price}</p>
+        <p className="text-blue-600 font-bold">₹{item.price}</p>
       </div>
       <div className="flex items-center space-x-2">
         <button
