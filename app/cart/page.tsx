@@ -49,7 +49,7 @@ export default function Cart() {
         <div className="flex justify-between items-center mb-4">
           <span className="text-2xl font-bold text-gray-800">Total:</span>
           <span className="text-2xl font-bold text-blue-600">
-            ${totalPrice.toFixed(2)}
+            ₹{totalPrice.toFixed(2)}
           </span>
         </div>
         <button className="w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-4 rounded transition-colors">

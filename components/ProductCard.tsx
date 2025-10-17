@@ -32,7 +32,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         </p>
         <div className="flex items-center justify-between">
           <span className="text-2xl font-bold text-blue-600">
-            ${product.price}
+            ₹{product.price}
           </span>
           <span className="text-sm text-gray-500 bg-gray-100 px-2 py-1 rounded">
             {product.category}

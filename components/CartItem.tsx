@@ -39,7 +39,7 @@ export default function CartItem({ item }: CartItemProps) {
       </div>
       <div className="text-right">
         <p className="font-bold text-lg">
-          ${(item.price * item.quantity).toFixed(2)}
+          ₹{(item.price * item.quantity).toFixed(2)}
         </p>
         <button
           onClick={() => dispatch(removeFromCart(item.id))}
